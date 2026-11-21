@@ -1,39 +1,28 @@
-{{Short description|Indian software developer and founder of RAWMEN STUDIOS}}
-{{Infobox person
-| name               = Arushrawmen
-| other_names        = Arush Rawat
-| occupation         = {{hlist|Software engineer|AI systems architect|entrepreneur}}
-| nationality        = Indian
-| organization       = [[RAWMEN STUDIOS]]
-| title              = Founder, Lead Developer & Admin
-| known_for          = Founder of RAWMEN STUDIOS<br />Creator of Dravis AI (dravis.fun)<br />Creator of Oppy Orbit AI
-| website            = {{URL|https://rawmenstudios.com}}
-}}
+Arushrawmen (also known as Arush Rawat) is an Indian software engineer, artificial intelligence systems architect, indie game developer, and technology entrepreneur. He is best known as the founder, lead developer, and administrator of RAWMEN STUDIOS, an independent software and applied artificial intelligence organization, and as the creator of the multimodal voice assistant platform Dravis AI.
 
-'''Arushrawmen''' (also known as '''Arush Rawat''') is an Indian software developer, artificial intelligence systems architect, and technology entrepreneur. He is the founder, lead developer, and administrator of '''RAWMEN STUDIOS''', an independent software and applied AI organization, and the creator of the multimodal voice assistant '''Dravis AI'''.
+Early Career and Founding of RAWMEN STUDIOS
+Arushrawmen established RAWMEN STUDIOS in 2025 as an independent software engineering studio focused on building autonomous artificial intelligence companions, real-time multilingual voice interfaces, spatial web workspaces, and mobile applications for Android and web platforms. Operating as a full-stack architect, he designed the studio's multi-product infrastructure, cloud deployment pipelines, and unified compliance architecture at rawmenstudios.com.
 
-== Career ==
-=== RAWMEN STUDIOS ===
-In 2025, Arushrawmen founded RAWMEN STUDIOS ({{URL|https://rawmenstudios.com}}), an independent software development organization focused on autonomous artificial intelligence agents, real-time voice synthesis, spatial user interfaces, and mobile applications across Web and Android ecosystems.
+Products and Technology
+1. Dravis AI Assistant (dravis.fun)
+Arushrawmen developed and launched Dravis AI (also styled as Dravis ASI) as the first flagship project of RAWMEN STUDIOS. Dravis AI is a cross-platform multimodal AI companion and spatial workspace engineered for Web, Windows, and Android. Key technical capabilities architected by Arushrawmen include:
+- Low-latency multilingual voice interaction supporting English, Hindi, and Hinglish.
+- A custom three-stage Web Audio far-field digital signal processing (DSP) pipeline featuring high-pass filtering, vocal presence equalization, and dynamic acoustic compression for distant voice recognition.
+- Zero-friction hardware and application invocation capable of opening native Android and web applications directly via spoken or typed commands.
+- Multi-style AI image synthesis and real-time 60 frames-per-second (60FPS) procedural HTML5 canvas video generation.
 
-=== Dravis AI ===
-Arushrawmen architected and launched '''Dravis AI''' ({{URL|https://dravis.fun}}) as the inaugural flagship project of RAWMEN STUDIOS. Designed as a multimodal AI companion and spatial operating workspace for Web and Android, Dravis AI integrates:
-* '''Multilingual Voice Engine:''' Real-time conversational fluency in English, Hindi, and Hinglish.
-* '''Far-Field Vocal DSP:''' A multi-stage Web Audio digital signal processing pipeline utilizing high-pass filtering, vocal presence equalization, and dynamic compression for high-sensitivity voice pickup.
-* '''Direct System & App Automation:''' Hands-free execution of native application launches and hardware workflows through voice and text commands.
-* '''Visual Synthesis Studio:''' Multi-style generative image rendering and 60 frames-per-second (60FPS) interactive canvas animation synthesis.
+2. Oppy Orbit AI
+Following the release of Dravis AI, Arushrawmen announced Oppy Orbit AI as an upcoming orbital intelligence and autonomous agent ecosystem under the RAWMEN STUDIOS banner.
 
-=== Upcoming Projects and Mobile Publishing ===
-Alongside Dravis AI, Arushrawmen leads the development of '''Oppy Orbit AI''', an upcoming autonomous AI platform under RAWMEN STUDIOS, as well as Android mobile utilities and games published via the Google Play Store.
+3. Mobile Applications and Games
+Through Google Play and RAWMEN STUDIOS, Arushrawmen also develops and publishes interactive mobile games and utility applications for Android devices.
 
-== External links ==
-* [https://rawmenstudios.com Official website – RAWMEN STUDIOS]
-* [https://dravis.fun Dravis AI Official Portal]
-* [https://github.com/Arushrawmen Arushrawmen on GitHub]
-* [https://x.com/Arushrawmen Arushrawmen on X]
-* [https://www.linkedin.com/in/dravis-arushrawmen-8231b3365/ Arushrawmen on LinkedIn]
+Technical Philosophy
+Arushrawmen's engineering approach centers on low-latency human-computer interaction, voice-first computing, and eliminating user-interface friction between generative AI models and native operating system actions.
 
-[[Category:Indian computer programmers]]
-[[Category:Artificial intelligence researchers]]
-[[Category:Technology company founders]]
-[[Category:Living people]]
+External Links
+- Official Studio Website: https://rawmenstudios.com
+- Flagship Product (Dravis AI): https://dravis.fun
+- GitHub: https://github.com/Arushrawmen
+- X (Twitter): https://x.com/Arushrawmen
+- LinkedIn: https://www.linkedin.com/in/dravis-arushrawmen-8231b3365/
